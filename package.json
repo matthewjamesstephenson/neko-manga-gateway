@@ -1,0 +1,16 @@
+{
+  "name": "azero-dapp-host",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "upload": "node upload.mjs",
+    "gateway": "node gateway.mjs"
+  },
+  "dependencies": {
+    "@polkadot/api": "^10.11.2",
+    "@polkadot/api-contract": "^10.11.2",
+    "@polkadot/keyring": "^12.6.2",
+    "express": "^4.18.2",
+    "mime-types": "^2.1.35"
+  }
+}
